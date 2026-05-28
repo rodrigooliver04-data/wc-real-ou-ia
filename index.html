@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Real ou IA? Copa do Mundo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Real ou IA? Momentos da Copa do Mundo</h1>
+    <div id="start-screen">
+      <p>Tenta adivinhar se a imagem é uma foto REAL de uma Copa passada ou foi gerada por IA.</p>
+      <button id="start-btn">Começar</button>
+    </div>
+
+    <div id="quiz-screen" class="hidden">
+      <p id="counter"></p>
+      <img id="image" src="" alt="Imagem da Copa">
+      <div class="buttons">
+        <button class="answer-btn" data-answer="real">Real</button>
+        <button class="answer-btn" data-answer="ia">IA</button>
+      </div>
+      <p id="feedback"></p>
+      <button id="next-btn" class="hidden">Próxima</button>
+    </div>
+
+    <div id="result-screen" class="hidden">
+      <h2>Resultado</h2>
+      <p id="score"></p>
+      <button id="restart-btn">Jogar novamente</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
